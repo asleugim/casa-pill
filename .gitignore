@@ -1,6 +1,6 @@
 /target
 token.bin
-config.toml
+/config.toml
 *.exe
 # Anotações de trabalho feitas em uma casa de verdade.
 /docs/2026-*.md

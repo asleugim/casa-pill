@@ -30,6 +30,12 @@ jobs:
       - run: python -I .github/conferir.py
       - run: cargo test --locked
       - run: cargo build --release --locked
+      - name: The program runs without the Visual C++ runtime installed
+        run: |
+          if grep -aqiE '(vcruntime|msvcp)[0-9a-z_]*\.dll' target/release/casa-pill.exe; then
+            echo "::error::casa-pill.exe needs the Visual C++ runtime"
+            exit 1
+          fi
       - name: Gather the files
         run: |
           mkdir saida
