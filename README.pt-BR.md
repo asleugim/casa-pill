@@ -1,5 +1,12 @@
 # Casa Pill
 
+[![CI](https://img.shields.io/github/actions/workflow/status/asleugim/casa-pill/conferir.yml?branch=main&label=CI&logo=github)](https://github.com/asleugim/casa-pill/actions/workflows/conferir.yml)
+[![CodeQL](https://img.shields.io/github/actions/workflow/status/asleugim/casa-pill/codeql.yml?branch=main&label=CodeQL&logo=github)](https://github.com/asleugim/casa-pill/actions/workflows/codeql.yml)
+[![Licença: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-blue)](LICENSE-MIT)
+![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
+[![Smooth 0.7.1](https://img.shields.io/badge/Smooth-0.7.1-5b5bd6)](https://github.com/fursonek/smooth)
+[![GitHub Sponsors](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/asleugim)
+
 **Uma pílula do Home Assistant para a barra [Smooth](https://github.com/fursonek/smooth), no Windows 11.** Suas luzes, tomadas, TVs e sensores a um clique da barra.
 
 [English](README.md)
