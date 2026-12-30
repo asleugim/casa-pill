@@ -1,0 +1,35 @@
+name: Problem / Problema
+description: Something does not work / Algo não funciona
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        English or Portuguese, as you prefer. **Do not paste tokens, addresses of your home or the `token.bin` file.** Hide names you would rather not share in screenshots.
+
+        Em inglês ou português. **Não cole tokens, o endereço da sua casa nem o arquivo `token.bin`.** Esconda nas fotos os nomes que não quiser mostrar.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect? / O que aconteceu e o que você esperava?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it / Passos para ver o problema
+      description: Does it also happen with `casa-pill.exe --demo`? / Também acontece com `casa-pill.exe --demo`?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions / Versões
+      placeholder: Casa Pill 0.2.0, Smooth 0.7.1, Home Assistant 2026.12, Windows 11 25H2
+    validations:
+      required: true
+  - type: input
+    id: screen
+    attributes:
+      label: Screen size and scale / Tamanho e escala da tela
+      placeholder: 2560 × 1440, 100%

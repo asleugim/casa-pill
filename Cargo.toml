@@ -1,0 +1,39 @@
+[package]
+name = "casa-pill"
+description = "Casa Pill: a Home Assistant pill for the Smooth taskbar"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.90"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+publish = false
+
+[dependencies]
+smooth-compose = { git = "https://github.com/fursonek/smooth", tag = "v0.7.1" }
+smooth-shapes = { git = "https://github.com/fursonek/smooth", tag = "v0.7.1" }
+smooth-motion = { git = "https://github.com/fursonek/smooth", tag = "v0.7.1" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.9"
+tungstenite = { version = "0.28", features = ["native-tls"] }
+windows-core = "=0.62.2"
+windows-numerics = "0.3"
+
+[dependencies.windows]
+version = "=0.62.2"
+features = [
+  "Foundation", "Foundation_Numerics", "System", "UI", "UI_Composition", "UI_Composition_Desktop",
+  "Win32_Foundation", "Win32_Globalization", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_NetworkManagement_Dns", "Win32_Networking_WinHttp", "Win32_Security_Cryptography",
+  "Win32_System_Com", "Win32_System_DataExchange", "Win32_System_LibraryLoader", "Win32_System_Memory", "Win32_System_Ole",
+  "Win32_System_Power", "Win32_System_Registry", "Win32_System_SystemServices", "Win32_System_Threading", "Win32_System_Time", "Win32_System_Variant", "Win32_System_WinRT", "Win32_System_WinRT_Composition",
+  "Win32_UI_Accessibility", "Win32_UI_Controls", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_Shell", "Win32_UI_WindowsAndMessaging",
+]
+
+[profile.dev]
+opt-level = 1
+
+[profile.release]
+lto = "fat"
+codegen-units = 1
+opt-level = "s"
+strip = true

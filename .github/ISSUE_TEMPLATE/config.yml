@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Smooth
+    url: https://github.com/fursonek/smooth/issues
+    about: Problems with the bar itself, with Casa Pill closed.

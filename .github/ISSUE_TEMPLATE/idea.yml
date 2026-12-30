@@ -1,0 +1,10 @@
+name: Idea / Ideia
+description: Something you miss / Algo que faz falta
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you want to do that you cannot do today? / O que você quer fazer e hoje não consegue?
+    validations:
+      required: true
