@@ -2,6 +2,8 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/asleugim/casa-pill/conferir.yml?branch=main&label=CI&logo=github)](https://github.com/asleugim/casa-pill/actions/workflows/conferir.yml)
 [![CodeQL](https://img.shields.io/github/actions/workflow/status/asleugim/casa-pill/codeql.yml?branch=main&label=CodeQL&logo=github)](https://github.com/asleugim/casa-pill/actions/workflows/codeql.yml)
+[![Versão](https://img.shields.io/github/v/release/asleugim/casa-pill?label=release)](https://github.com/asleugim/casa-pill/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/asleugim/casa-pill/casa-pill.exe?label=downloads)](https://github.com/asleugim/casa-pill/releases)
 [![Licença: MIT OR Apache-2.0](https://img.shields.io/badge/License-MIT%20OR%20Apache--2.0-blue)](LICENSE-MIT)
 ![Windows 11](https://img.shields.io/badge/Windows-11-0078D4)
 [![Smooth 0.7.1](https://img.shields.io/badge/Smooth-0.7.1-5b5bd6)](https://github.com/fursonek/smooth)
